@@ -1,0 +1,78 @@
+.login-container {
+  display: flex;
+  justify-content: center;
+  width: 350px;
+  margin: 80px auto;
+  padding: 30px 25px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0px 10px 10px 0px #4a90e2;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.App {
+  display: flex;
+  justify-content: center;
+}
+
+/* Heading */
+.login-container h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Form */
+.login-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Input fields */
+.login-container input[type="text"],
+.login-container input[type="email"],
+.login-container input[type="password"] {
+  padding: 12px 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  width: 200px;
+  transition: border 0.3s;
+}
+
+.login-container input:focus {
+  border-color: #4a90e2;
+  outline: none;
+  box-shadow: 0 0 4px rgba(74, 144, 226, 0.3);
+}
+
+/* Error message */
+.login-container .error {
+  font-size: 13px;
+  color: #e74c3c;
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+/* Submit button */
+.login-container button[type="submit"] {
+  background: #4a90e2;
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 200px;
+  transition: background 0.3s;
+}
+
+.login-container button[type="submit"]:hover {
+  background: #357abd;
+}
+
+.login-container button[type="submit"]:disabled {
+  background: #a5c4eb;
+  cursor: not-allowed;
+}
